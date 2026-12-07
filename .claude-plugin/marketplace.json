@@ -1,0 +1,13 @@
+{
+  "name": "master-prompt",
+  "owner": {
+    "name": "kalosteve"
+  },
+  "plugins": [
+    {
+      "name": "master-prompt",
+      "source": "./"
+    }
+  ],
+  "description": "Master prompt: one click turns your rough draft into a stronger prompt in Claude Code"
+}

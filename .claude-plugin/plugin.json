@@ -1,0 +1,45 @@
+{
+  "name": "master-prompt",
+  "version": "1.2.0",
+  "description": "A ✦ Master prompt button above the prompt box that rewrites your draft into a stronger, more ambitious prompt for you to review before sending",
+  "author": {
+    "name": "kalosteve"
+  },
+  "homepage": "https://github.com/kalosteve/claude-master-prompt",
+  "repository": "https://github.com/kalosteve/claude-master-prompt",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "model": {
+      "type": "string",
+      "title": "Model",
+      "description": "Model that rewrites the draft: sonnet, opus, haiku or a full model id. Empty or invalid falls back to sonnet.",
+      "default": "sonnet"
+    },
+    "chatContext": {
+      "type": "string",
+      "title": "Chat reading",
+      "description": "What the rewrite may read besides your draft: off (only the draft), recent (the last 10 messages) or whole (the whole chat, newest 200,000 characters).",
+      "default": "off",
+      "options": [
+        "off",
+        "recent",
+        "whole"
+      ]
+    },
+    "effort": {
+      "type": "string",
+      "title": "Effort",
+      "description": "How hard the model thinks: default (the model's own), low, medium, high, xhigh or max. Higher is slower and costs more; ignored by models without effort levels.",
+      "default": "default",
+      "options": [
+        "default",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_comment": "Example of the block the installer writes into ~/.claude/settings.json (Windows: %USERPROFILE%\\.claude\\settings.json). Merge it by hand only if you don't use install.ps1 / install.sh or /plugin configure. No secrets: the plugin uses your normal Claude Code sign-in.",
+  "pluginConfigs": {
+    "master-prompt@master-prompt": {
+      "options": {
+        "model": "sonnet",
+        "effort": "default",
+        "chatContext": "off"
+      }
+    }
+  }
+}

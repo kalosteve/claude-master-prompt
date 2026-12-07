@@ -1,0 +1,61 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="hero-title hero-description">
+  <title id="hero-title">Master prompt: one click turns a rough draft into a stronger prompt</title>
+  <desc id="hero-description">A cursor clicks Master prompt above a rough signup-form request. An arrow points to the rewritten prompt with a clear goal, steps, and completion criteria.</desc>
+
+  <style>
+    .heading { font-family: system-ui, -apple-system, Segoe UI, sans-serif; }
+    .ui { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .label { font-size: 15px; font-weight: 700; font-variant: small-caps; letter-spacing: 1.4px; fill: #9a9a9a; }
+    .panel { fill: #262626; stroke: #3a3a3a; }
+    .prompt { fill: #1a1a1a; stroke: #3a3a3a; }
+    .accent { fill: #d97757; }
+  </style>
+
+  <rect width="1280" height="640" fill="#1a1a1a"/>
+
+  <g class="heading" text-anchor="middle">
+    <text x="640" y="105" font-size="54" font-weight="750" fill="#ececec"><tspan class="accent">&#x2726;</tspan> Master prompt</text>
+    <text x="640" y="148" font-size="21" fill="#9a9a9a">One click turns your rough draft into the prompt you should have written.</text>
+  </g>
+
+  <g class="ui">
+    <rect class="panel" x="76" y="259" width="452" height="250" rx="20"/>
+    <text class="label" x="100" y="296">Your draft</text>
+
+    <rect class="prompt" x="100" y="362" width="404" height="123" rx="14"/>
+    <text x="124" y="415" font-size="17" fill="#ececec">
+      <tspan x="124" y="415">the signup form lets people submit</tspan>
+      <tspan x="124" y="442">an empty email, fix it</tspan>
+    </text>
+
+    <rect x="335" y="305" width="169" height="52" rx="8" fill="none" stroke="#6b6b6b" stroke-width="1.5"/>
+    <text class="accent" x="352" y="336" font-size="16">&#x2726;</text>
+    <text x="371" y="336" font-size="14" font-weight="700" fill="#ececec">Master prompt</text>
+
+    <path d="M491 348 L491 369 L496.5 364.5 L500.5 372 L505 369.5 L501 362 L508 361 Z"
+          fill="#ececec" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+
+  <path d="M556 384 H606 M590 368 L606 384 L590 400" fill="none" stroke="#d97757"
+        stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g class="ui">
+    <rect class="panel" x="636" y="194" width="568" height="380" rx="20"/>
+    <text class="label" x="660" y="231">After <tspan class="accent">&#x2726;</tspan> Master prompt</text>
+
+    <rect class="prompt" x="660" y="254" width="520" height="296" rx="14"/>
+    <text x="684" y="296" font-size="15" fill="#ececec">
+      <tspan x="684" y="296">Fix the signup form so it rejects an empty email.</tspan>
+      <tspan x="684" y="318" xml:space="preserve"> </tspan>
+      <tspan x="684" y="340">Goal: an empty or whitespace-only email never</tspan>
+      <tspan x="684" y="362">reaches the backend; the user sees an inline error.</tspan>
+      <tspan x="684" y="384" xml:space="preserve"> </tspan>
+      <tspan x="684" y="406">Do:</tspan>
+      <tspan x="684" y="428">- Validate on the client and on the server.</tspan>
+      <tspan x="684" y="450">- Trim input; whitespace-only counts as empty.</tspan>
+      <tspan x="684" y="472">- Keep valid emails working as before.</tspan>
+      <tspan x="684" y="494" xml:space="preserve"> </tspan>
+      <tspan x="684" y="516">Done when: both cases are rejected and tests pass.</tspan>
+    </text>
+  </g>
+</svg>
