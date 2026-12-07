@@ -178,6 +178,7 @@ Each press is one request, billed to your Claude account like any other. With `s
 ## Limitations
 
 - **Where it shows:** the desktop app's **Code** tab and Claude Code in a terminal. Not VS Code (no room beside the prompt) and not the regular Claude chat.
+- **Not before your first message (desktop app):** a new desktop chat only starts Claude Code when you send your first message, so the pill appears from then on. Plugins can't run before that.
 - **No back-and-forth:** it rewrites in one go and doesn't ask you questions. If your draft is missing something only you know, the rewrite can't fill it in; edit it before sending.
 - **Click target:** only the label words are clickable, not the padding around them.
 - **Shape:** the pill has rounded corners, not fully round ends. Plugins can't set a corner radius.
